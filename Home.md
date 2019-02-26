@@ -6,5 +6,5 @@ Este juego se ha desarrollado utilizando [RESCORM](https://github.com/agordillo/
 
 # Documentación  
 * [Instalación](https://github.com/aemartos/whatsapp_true_false_game_react/wiki/Instalaci%C3%B3n)
-* [JSON de configuración de contenidos]()
-* [JSON de configuración de desarrolladores]()
+* [JSON de configuración de contenidos](https://github.com/aemartos/whatsapp_true_false_game_react/wiki/JSON-de-configuraci%C3%B3n-de-contenidos)
+* [JSON de configuración de desarrolladores](https://github.com/aemartos/whatsapp_true_false_game_react/wiki/JSON-de-configuraci%C3%B3n-de-desarrolladores)
