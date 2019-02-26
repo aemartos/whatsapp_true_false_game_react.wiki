@@ -5,6 +5,6 @@ WhatsApp True False Game React es un juego configurable de código abierto desar
 Este juego se ha desarrollado utilizando [RESCORM](https://github.com/agordillo/RESCORM). Además de la documentación ofrecida en esta Wiki, se aconseja consultar la [documentación oficial de RESCORM](https://github.com/agordillo/RESCORM/wiki).
 
 # Documentación  
-* [Instalación]()
+* [Instalación](https://github.com/aemartos/whatsapp_true_false_game_react/wiki/Instalaci%C3%B3n)
 * [JSON de configuración de contenidos]()
 * [JSON de configuración de desarrolladores]()
