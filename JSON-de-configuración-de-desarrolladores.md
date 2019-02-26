@@ -17,4 +17,4 @@ Además de la editar los parámetros mencionados en la [página de configuració
 <br/>
 
 **ARCHIVO whatsapp.json** <br/>
-Este archivo se encuentra en /app/config/examples/whatsapp.json. Se pueden crear nuevos archivos JSON en la carpeta 'examples' para generar nuevas aplicaciones. Para ver cómo hacerlo, por favor visita la [página de configuración de contenidos](https://github.com/aemartos/mail_true_false_game_react/wiki/JSON-de-configuraci%C3%B3n-de-contenidos).
+Este archivo se encuentra en /app/config/examples/whatsapp.json. Se pueden crear nuevos archivos JSON en la carpeta 'examples' para generar nuevas aplicaciones. Para ver cómo hacerlo, por favor visita la [página de configuración de contenidos](https://github.com/aemartos/whatsapp_true_false_game_react/wiki/JSON-de-configuraci%C3%B3n-de-contenidos).
