@@ -33,34 +33,23 @@ En las siguiente tablas se explican las diferentes opciones que pueden ser espec
 | secure | Si la URL introducida en los campos anteriores es segura o no (true/false) | 
 | true_or_false | Si la respuesta correcta a la pregunta asociada al sitio web es verdadera o falsa (true/false) | 
 | score | La puntuación de cada pregunta asociada a cada sitio web (number) | 
-| subject | Asunto del mail. |
-| preview | Previsualización del contenido del mail. |
-| date | Fecha del mail. |
-| mailer | Quién envía el mail. |
-| mailContent | Contenido del mail, explicado más abajo. |
+| title | Título del grupo de WhatsApp. |
+| preview | Previsualización del contenido del WhatsApp. |
+| chatImg | Miniatura del grupo de WhatsApp. |
+| whatsappContent | Contenido del WhatsApp, explicado más abajo. |
 | feedback_path | URL del sitio web o imagen a mostrar en la reatroalimentación. Si se deja en blanco no se mostrará nada. | 
-| feedback_search | Búsqueda en Google relacionada con el mail en cuestión. |
+| feedback_search | Búsqueda en Google relacionada con el WhatsApp en cuestión. |
 | feedback_sitename | Nombre de la fuente del feedback_path. |
 
 <br/>
 
-**Campos de 'mailContent'**
+**Campos de 'whatsappContent'**
 
 | Key           | Descripción |
 |:-------------|:-------------|
-| image | Imagen principal del mail. Los parámetros que contiene se explican a continuación. |
-| paragraphs | Contenido del mail, a saber: text, image, link, button y footer. Los parámetros que contiene cada uno se explican a continuación. |
-
-<br/>
-
-**Parámetros de 'paragraphs'**
-
-| Key           | Descripción |
-|:-------------|:-------------|
+| image | URL donde está alojada la imagen que se quiera mostrar. |
 | text | Texto plano. |
-| image | Puede contener 3 parámetros: **alignment** (alineación de la imagen: left, right, center), **size** (tamaño en px) y **href** (donde está alojada la imagen). |
 | link | Puede contener 2 parámetros: **text** (texto que aparece en en link) y **href** (URL a la que apunta el link). |
-| button | Puede contener 4 parámetros: **color** (color del background del botón), **text** (texto que precede al botón), **buttonContent** (texto que aparece en el botón) y **href** (URL a la que apunta el botón). |
-| footer | Puede contener ilimitados campos **text**, con textos planos. |
+| time | Hora en la que se mandó el WhatsApp, todos los globos de mensajes contienen esta key. |
 
 <br/>
